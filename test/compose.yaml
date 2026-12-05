@@ -5,7 +5,7 @@ include:
 
 services:
   test:
-    image: node:26.13-bookworm-slim
+    image: node:26.14-bookworm-slim
     volumes:
       - ./:/test:ro
     working_dir: /test
