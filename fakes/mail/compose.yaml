@@ -1,7 +1,7 @@
 # Catches every email locally. Apps send to smtp://mailpit:1025; read them at http://localhost:8025.
 services:
   mailpit:
-    image: ghcr.io/axllent/mailpit:v1.34.0
+    image: ghcr.io/axllent/mailpit:v1.34.1
     profiles: [fakes]
     environment:
       MP_SMTP_AUTH_ACCEPT_ANY: "1"
